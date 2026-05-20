@@ -274,7 +274,7 @@ def gerar_pdf():
             return redirect(url_for("index"))
 
         ggr = ggr_form if ggr_form > 0 else sum(lista_ggr)
-        receita_liquida = comissao
+        receita_liquida = ggr - comissao
 
         if novos_jogadores > 0:
             ticket_medio = receita_liquida / novos_jogadores
