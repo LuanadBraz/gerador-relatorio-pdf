@@ -94,7 +94,7 @@ def gerar_grafico(meses, ggr, receita, path):
     plt.close()
 
 
-def draw_logo(c, x, y):
+#def draw_logo(c, x, y):
     #logo_path = os.path.join(BASE_DIR, "static", "Logonova.png")
 
     #largura = 50 * mm
