@@ -95,21 +95,21 @@ def gerar_grafico(meses, ggr, receita, path):
 
 
 def draw_logo(c, x, y):
-    logo_path = os.path.join(BASE_DIR, "static", "Logonova.png")
+    #logo_path = os.path.join(BASE_DIR, "static", "Logonova.png")
 
-    largura = 50 * mm
-    altura = 18 * mm
+    #largura = 50 * mm
+    #altura = 18 * mm
 
-    if os.path.exists(logo_path):
-        c.drawImage(
-            logo_path,
-            x,
-            y - altura,
-            width=largura,
-            height=altura,
-            preserveAspectRatio=True,
-            mask="auto"
-        )
+    #if os.path.exists(logo_path):
+        #c.drawImage(
+            #logo_path,
+            #x,
+            #y - altura,
+            #width=largura,
+            #height=altura,
+            #preserveAspectRatio=True,
+            #mask="auto"
+        #)#
 
 
 def draw_period_table(c, x, y_top, width, periodo, data_atualizacao):
