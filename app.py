@@ -313,7 +313,7 @@ def gerar_pdf():
         area_w = page_w - (2 * margem_x)
         topo = page_h - 15 * mm
 
-        draw_logo(c, margem_x, topo - 5 * mm)
+        #draw_logo(c, margem_x, topo - 5 * mm)
 
         c.setFillColor(colors.HexColor("#264a73"))
         c.setFont("Helvetica-Bold", 17)
